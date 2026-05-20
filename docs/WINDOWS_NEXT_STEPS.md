@@ -14,7 +14,7 @@ Use this file when you pick the project back up on your Windows gaming PC.
 ```powershell
 git clone https://github.com/Ali-Jilani/LolDraftAssist.git
 cd LolDraftAssist
-git checkout codex/windows-first-draft-assist
+git checkout codex-windows-first-draft-assist
 npm install
 ```
 
