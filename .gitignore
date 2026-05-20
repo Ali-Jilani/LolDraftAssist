@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vite/
+.local-cache/
+coverage/
+data/user-data.json
+data/backups/
+helpers/windows-ocr/bin/
+helpers/windows-ocr/obj/
+*.log
